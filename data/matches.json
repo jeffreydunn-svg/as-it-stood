@@ -1,0 +1,138 @@
+{
+  "isDemo": true,
+  "updatedAt": "2026-12-20T18:00:00Z",
+  "leagues": {
+    "PL": {
+      "name": "Premier League",
+      "season": "2026/27",
+      "matches": [
+        {
+          "id": 1001,
+          "utcDate": "2026-12-20T16:30:00Z",
+          "matchday": 16,
+          "status": "FINISHED",
+          "home": {
+            "tla": "ARS",
+            "shortName": "Arsenal",
+            "crest": ""
+          },
+          "away": {
+            "tla": "MUN",
+            "shortName": "Man United",
+            "crest": ""
+          },
+          "score": {
+            "home": 2,
+            "away": 1
+          }
+        },
+        {
+          "id": 1002,
+          "utcDate": "2026-12-19T15:00:00Z",
+          "matchday": 16,
+          "status": "FINISHED",
+          "home": {
+            "tla": "MCI",
+            "shortName": "Man City",
+            "crest": ""
+          },
+          "away": {
+            "tla": "AVL",
+            "shortName": "Aston Villa",
+            "crest": ""
+          },
+          "score": {
+            "home": 3,
+            "away": 1
+          }
+        },
+        {
+          "id": 1003,
+          "utcDate": "2026-12-19T15:00:00Z",
+          "matchday": 16,
+          "status": "FINISHED",
+          "home": {
+            "tla": "CHE",
+            "shortName": "Chelsea",
+            "crest": ""
+          },
+          "away": {
+            "tla": "NEW",
+            "shortName": "Newcastle",
+            "crest": ""
+          },
+          "score": {
+            "home": 1,
+            "away": 1
+          }
+        },
+        {
+          "id": 1004,
+          "utcDate": "2026-12-19T12:30:00Z",
+          "matchday": 16,
+          "status": "FINISHED",
+          "home": {
+            "tla": "LIV",
+            "shortName": "Liverpool",
+            "crest": ""
+          },
+          "away": {
+            "tla": "TOT",
+            "shortName": "Tottenham",
+            "crest": ""
+          },
+          "score": {
+            "home": 2,
+            "away": 0
+          }
+        }
+      ]
+    },
+    "ELC": {
+      "name": "Championship",
+      "season": "2026/27",
+      "matches": [
+        {
+          "id": 2001,
+          "utcDate": "2026-12-19T15:00:00Z",
+          "matchday": 22,
+          "status": "FINISHED",
+          "home": {
+            "tla": "SHU",
+            "shortName": "Sheffield Utd",
+            "crest": ""
+          },
+          "away": {
+            "tla": "MID",
+            "shortName": "Middlesbrough",
+            "crest": ""
+          },
+          "score": {
+            "home": 2,
+            "away": 0
+          }
+        },
+        {
+          "id": 2002,
+          "utcDate": "2026-12-19T15:00:00Z",
+          "matchday": 22,
+          "status": "FINISHED",
+          "home": {
+            "tla": "LEE",
+            "shortName": "Leeds United",
+            "crest": ""
+          },
+          "away": {
+            "tla": "NOR",
+            "shortName": "Norwich",
+            "crest": ""
+          },
+          "score": {
+            "home": 1,
+            "away": 1
+          }
+        }
+      ]
+    }
+  }
+}
