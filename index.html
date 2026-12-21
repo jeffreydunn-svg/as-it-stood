@@ -450,7 +450,7 @@
       position: sticky;
       top: 0;
       z-index: 30;
-      padding-top: var(--safe-top);
+      padding-top: calc(var(--safe-top) + 20px);
       background: rgba(13, 12, 20, 0.94);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
@@ -639,7 +639,7 @@
     /* Sticky Column Bar */
     .table-cols {
       position: sticky;
-      top: calc(56px + var(--safe-top));
+      top: calc(76px + var(--safe-top));
       z-index: 25;
       height: 32px;
       padding: 0 14px;
